@@ -1,0 +1,29 @@
+/* ── மொபைல் வடிவமைப்பு ── */
+@media (max-width: 968px) {
+    .navbar { flex-direction: column; gap: 15px; padding: 15px; }
+    .nav-links { width: 100%; overflow-x: auto; justify-content: flex-start; padding-bottom: 5px; }
+    .hero-3d-wrapper { grid-template-columns: 1fr; text-align: center; }
+    .hero-buttons { justify-content: center; }
+    .card-viewport-3d { display: none; }
+    .glitch-title { font-size: 2.2rem; }
+    .pro-metaverse-layout { grid-template-columns: 1fr; }
+    .main-3d-lab-viewport { height: 350px; }
+}/* Logout பட்டனுக்கான எளிய ஸ்டைல் */
+.user-status-zone {
+    display: flex;
+    align-items: center;
+    padding: 8px 15px;
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 20px;
+    transition: 0.3s;
+}
+
+.user-status-zone:hover {
+    background: rgba(255, 0, 0, 0.2);
+    color: #ff4757;
+}
+.gradient-text {
+    background: linear-gradient(90deg, var(--neon-blue), var(--neon-cyan));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
