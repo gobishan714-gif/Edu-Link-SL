@@ -26,7 +26,7 @@
         <ul class="nav-links">
             <li><a href="#" class="nav-btn active" data-target="home" onclick="switchPage('home', this)"><i class="fas fa-qrcode"></i> <span data-key="nav-home">முகப்பு</span></a></li>
             <li><a href="#" class="nav-btn" data-target="resources" onclick="switchPage('resources', this)"><i class="fas fa-folder-open"></i> <span data-key="nav-resources">வளங்கள் கூடம்</span></a></li>
-            <li><a href="#" class="nav-btn" data-target="pro-features" onclick="switchPage('pro-features', this)"><i class="fas fa-flask-vial"></i> <span data-key="nav-pro">3D Lab</span></a></li>
+            <li><a href="#" class="nav-btn" data-target="student-dashboard" onclick="switchPage('student-dashboard', this)"><i class="fas fa-chart-line"></i> <span data-key="nav-dashboard">Dashboard</span></a></li>
             <!-- 🔒 ஆரம்பத்தில் இந்த பட்டன் மறைக்கப்பட்டிருக்கும் (display: none) -->
             <li id="nav-chatbot-li" style="display: none;"><a href="#" class="nav-btn" data-target="chatbot" onclick="switchPage('chatbot', this)"><i class="fas fa-brain"></i> <span data-key="nav-chatbot">Edu-Link Assistant</span></a></li>
         </ul>
@@ -155,8 +155,24 @@
                 </div>
 
                 <div class="resources-grid" id="mega-papers-grid">
+                  
 <script>
         const papers = [
+            { title: "Tamil Past Paper 2024", sub: "O/L - Tamil", icon: "fa-calculator", link: "https://drive.google.com/file/d/1q1YptQsem9BAw8PTE23fG3sAP5TUCeSn/view?usp=sharing" },
+            { title: "English Past Paper 2024", sub: "O/L - Tamil", icon: "fa-calculator", link: "https://drive.google.com/file/d/1q1YptQsem9BAw8PTE23fG3sAP5TUCeSn/view?usp=sharing" },
+            { title: "Maths Past Paper 2024", sub: "O/L - Tamil", icon: "fa-calculator", link: "https://drive.google.com/file/d/1q1YptQsem9BAw8PTE23fG3sAP5TUCeSn/view?usp=sharing" },
+            { title: "Religion Past Paper 2024", sub: "O/L - Tamil", icon: "fa-calculator", link: "https://drive.google.com/file/d/1q1YptQsem9BAw8PTE23fG3sAP5TUCeSn/view?usp=sharing" },
+            { title: "German Past Paper 2024", sub: "O/L - Tamil", icon: "fa-calculator", link: "https://drive.google.com/file/d/1q1YptQsem9BAw8PTE23fG3sAP5TUCeSn/view?usp=sharing" },
+            { title: "History Past Paper 2024", sub: "O/L - Tamil", icon: "fa-calculator", link: "https://drive.google.com/file/d/1q1YptQsem9BAw8PTE23fG3sAP5TUCeSn/view?usp=sharing" },
+            { title: "English LItreature Past Paper 2024", sub: "O/L - Tamil", icon: "fa-calculator", link: "https://drive.google.com/file/d/1q1YptQsem9BAw8PTE23fG3sAP5TUCeSn/view?usp=sharing" },
+            { title: "Tamil Litreature Past Paper 2024", sub: "O/L - Tamil", icon: "fa-calculator", link: "https://drive.google.com/file/d/1q1YptQsem9BAw8PTE23fG3sAP5TUCeSn/view?usp=sharing" },
+            { title: "Civics Past Paper 2024", sub: "O/L - Tamil", icon: "fa-calculator", link: "https://drive.google.com/file/d/1q1YptQsem9BAw8PTE23fG3sAP5TUCeSn/view?usp=sharing" },
+            { title: "Geography Past Paper 2024", sub: "O/L - Tamil", icon: "fa-calculator", link: "https://drive.google.com/file/d/1q1YptQsem9BAw8PTE23fG3sAP5TUCeSn/view?usp=sharing" },
+            { title: "Tamil Past Paper 2024", sub: "O/L - Tamil", icon: "fa-calculator", link: "https://drive.google.com/file/d/1q1YptQsem9BAw8PTE23fG3sAP5TUCeSn/view?usp=sharing" },
+            { title: "Tamil Past Paper 2024", sub: "O/L - Tamil", icon: "fa-calculator", link: "https://drive.google.com/file/d/1q1YptQsem9BAw8PTE23fG3sAP5TUCeSn/view?usp=sharing" },
+            { title: "Tamil Past Paper 2024", sub: "O/L - Tamil", icon: "fa-calculator", link: "https://drive.google.com/file/d/1q1YptQsem9BAw8PTE23fG3sAP5TUCeSn/view?usp=sharing" },
+            { title: "Tamil Past Paper 2024", sub: "O/L - Tamil", icon: "fa-calculator", link: "https://drive.google.com/file/d/1q1YptQsem9BAw8PTE23fG3sAP5TUCeSn/view?usp=sharing" },
+            { title: "Tamil Past Paper 2024", sub: "O/L - Tamil", icon: "fa-calculator", link: "https://drive.google.com/file/d/1q1YptQsem9BAw8PTE23fG3sAP5TUCeSn/view?usp=sharing" },
             { title: "Biology Model 2025", sub: "A/L - Science", icon: "fa-dna" },
             { title: "Maths Past Paper 2024", sub: "O/L - Mathematics", icon: "fa-calculator" },
             { title: "Physics Model 2025", sub: "A/L - Physics", icon: "fa-atom" },
@@ -179,18 +195,57 @@
             { title: "General Eng 2023", sub: "A/L - Common", icon: "fa-book" }
         ];
 
-        const grid = document.getElementById('mega-papers-grid');
-        papers.forEach(p => {
-            grid.innerHTML += `
-                <div class="educational-card paper-card">
-                    <div class="paper-icon"><i class="fas ${p.icon}"></i></div>
-                    <div class="paper-meta-tags"><span class="meta-tag">${p.sub}</span></div>
-                    <h4 class="paper-title-text">${p.title}</h4>
-                    <p class="paper-desc-text">தேசிய கல்வி நிறுவனத்தின் மாதிரி வினாத்தாள்.</p>
-                    <a href="#" class="download-link"><i class="fas fa-file-pdf"></i> கோப்பினைப் பதிவிறக்கு</a>
-                </div>
-            `;
-        });
+const grid = document.getElementById('mega-papers-grid');
+grid.innerHTML = ""; // பழையதை அழித்துவிட்டு புதிதாக சேர்க்க
+
+function deriveSubject(sub) {
+    if (/Science/i.test(sub)) return 'Science';
+    if (/Math/i.test(sub)) return 'Mathematics';
+    if (/English/i.test(sub)) return 'English';
+    return 'all';
+}
+function deriveGrade(sub) {
+    if (/Advanced Level|A\/L/i.test(sub)) return 'Advanced Level';
+    if (/Grade 11|O\/L/i.test(sub)) return 'Grade 11';
+    if (/Grade 10/i.test(sub)) return 'Grade 10';
+    if (/Grade 5/i.test(sub)) return 'Grade 5';
+    if (/Grade 1/i.test(sub)) return 'Grade 1';
+    return 'all';
+}
+function deriveSection(grade) {
+    if (grade === 'Advanced Level') return 'al';
+    if (grade === 'Grade 11' || grade === 'Grade 10') return 'secondary';
+    if (grade === 'Grade 5' || grade === 'Grade 1') return 'primary';
+    return 'all';
+}
+function deriveYear(title) {
+    const match = title.match(/20\d{2}/);
+    return match ? match[0] : 'all';
+}
+
+papers.forEach(paper => {
+    const card = document.createElement('div');
+    card.className = 'lab-card educational-card';
+    const subject = deriveSubject(paper.sub);
+    const grade = deriveGrade(paper.sub);
+    const section = deriveSection(grade);
+    const year = deriveYear(paper.title);
+
+    card.dataset.section = section;
+    card.dataset.grade = grade;
+    card.dataset.subject = subject;
+    card.dataset.year = year;
+
+    card.innerHTML = `
+        <i class="fas ${paper.icon}"></i>
+        <div class="card-info">
+            <h4>${paper.title}</h4>
+            <p>${paper.sub}</p>
+        </div>
+        <a href="${paper.link}" target="_blank" class="download-btn">பதிவிறக்கு</a>
+    `;
+    grid.appendChild(card);
+});
     </script>
 </div>
             </div>
@@ -204,18 +259,36 @@
             <div class="icon-container">
                 <i id="model-icon" class="fas fa-atom"></i>
             </div>
-            <h3 id="model-title">அணு மாதிரி</h3>
-            <p id="model-desc">அறிவியல் மாதிரி</p>
+            <h3 id="model-title">3D Lab Systems</h3>
+            <p id="model-desc">Explore immersive 3D pictures and system simulations for science, biology, and space.</p>
+            <div class="viewer-pictures">
+                <div class="picture-card">
+                    <div class="picture-placeholder pic-atom"></div>
+                    <h4>Atomic System</h4>
+                    <p>Visualize atomic structure and electron orbits in 3D.</p>
+                </div>
+                <div class="picture-card">
+                    <div class="picture-placeholder pic-cell"></div>
+                    <h4>Cellular System</h4>
+                    <p>Explore the plant cell and organelle systems through dynamic imagery.</p>
+                </div>
+                <div class="picture-card">
+                    <div class="picture-placeholder pic-solar"></div>
+                    <h4>Solar System</h4>
+                    <p>Navigate planetary bodies and orbital paths using vivid 3D visuals.</p>
+                </div>
+            </div>
         </div>
 
         <!-- வலது பக்கம்: 20 மாதிரிகளின் பட்டியல் -->
         <div class="sidebar-list">
-            <div class="lab-card" onclick="updateView('fa-atom', 'அணு மாதிரி', 'அறிவியல் மாதிரி')"><i class="fas fa-atom"></i> <span>அணு மாதிரி</span></div>
-            <div class="lab-card" onclick="updateView('fa-leaf', 'தாவரக் கலம்', 'உயிரியல் மாதிரி')"><i class="fas fa-leaf"></i> <span>தாவரக் கலம்</span></div>
-            <div class="lab-card" onclick="updateView('fa-heart', 'இதயம்', 'உடலியல் மாதிரி')"><i class="fas fa-heart"></i> <span>இதயம்</span></div>
-            <div class="lab-card" onclick="updateView('fa-dna', 'டி.என்.ஏ அமைப்பு', 'மரபணு மாதிரி')"><i class="fas fa-dna"></i> <span>டி.என்.ஏ அமைப்பு</span></div>
-            <div class="lab-card" onclick="updateView('fa-sun', 'சூரிய குடும்பம்', 'விண்வெளி மாதிரி')"><i class="fas fa-sun"></i> <span>சூரிய குடும்பம்</span></div>
-            <!-- இதுபோல் மீதமுள்ள 15 மாதிரிகளையும் சேர்த்துக் கொள்ளலாம் -->
+            <div class="lab-card" onclick="updateView('fa-atom', 'Atomic System', 'Visualize atomic structure in 3D.')"><i class="fas fa-atom"></i> <span>Atomic System</span></div>
+            <div class="lab-card" onclick="updateView('fa-dna', 'DNA System', 'Inspect genetic and molecular structures.')"><i class="fas fa-dna"></i> <span>DNA System</span></div>
+            <div class="lab-card" onclick="updateView('fa-leaf', 'Plant Cell System', 'Review plant biology systems in depth.')"><i class="fas fa-leaf"></i> <span>Plant Cell System</span></div>
+            <div class="lab-card" onclick="updateView('fa-sun', 'Solar System', 'Study planets and orbital systems.')"><i class="fas fa-sun"></i> <span>Solar System</span></div>
+            <div class="lab-card" onclick="updateView('fa-microscope', 'Microbiology System', 'Observe microscopic systems and organisms.')"><i class="fas fa-microscope"></i> <span>Microbiology System</span></div>
+            <div class="lab-card" onclick="updateView('fa-cogs', 'Physics System', 'Understand physics systems and energy flow.')"><i class="fas fa-cogs"></i> <span>Physics System</span></div>
+            <div class="lab-card" onclick="updateView('fa-atom', 'Chemical System', 'Explore chemistry system models.')"><i class="fas fa-flask"></i> <span>Chemical System</span></div>
         </div>
     </div>
 </section>
@@ -226,7 +299,152 @@
         document.getElementById('model-title').innerText = title;
         document.getElementById('model-desc').innerText = desc;
     }
+
+    document.addEventListener('DOMContentLoaded', () => {
+        document.querySelectorAll('.sidebar-link').forEach(link => {
+            link.addEventListener('click', event => {
+                event.preventDefault();
+                document.querySelectorAll('.sidebar-link').forEach(item => item.classList.remove('active'));
+                link.classList.add('active');
+                const tab = link.dataset.tab;
+                if (tab) {
+                    document.querySelectorAll('.dashboard-tab-section').forEach(section => {
+                        section.classList.toggle('active', section.dataset.tab === tab);
+                    });
+                }
+            });
+        });
+    });
 </script>
+        <!-- [4] மாணவர் ஸ்மார்ட் டாஷ்போர்டு -->
+        <section id="student-dashboard" class="page-section">
+            <div class="student-dashboard-layout">
+                <aside class="dashboard-sidebar">
+                    <div class="sidebar-brand">
+                        <i class="fas fa-graduation-cap"></i>
+                        <span>Edu-Link SL</span>
+                    </div>
+                    <nav class="sidebar-nav">
+                        <a href="#" class="sidebar-link active" data-tab="overview"><i class="fas fa-home"></i> Overview</a>
+                        <a href="#" class="sidebar-link" data-tab="courses"><i class="fas fa-book-open"></i> Courses</a>
+                        <a href="#" class="sidebar-link" data-tab="tasks"><i class="fas fa-calendar-check"></i> Tasks</a>
+                        <a href="#" class="sidebar-link" data-tab="progress"><i class="fas fa-chart-simple"></i> Progress</a>
+                    </nav>
+                    <div class="sidebar-footer">Student Dashboard</div>
+                </aside>
+                <main class="dashboard-main">
+                    <div class="dashboard-tab-section active" data-tab="overview">
+                        <div class="dashboard-banner">
+                            <div class="banner-copy">
+                                <p class="banner-eyebrow">Module Overview</p>
+                                <h2>Interactive Quiz &amp; Assessment System</h2>
+                                <p>The Quiz Module is an integrated feature within the Student Dashboard designed to facilitate self-assessment, track academic progress, and enhance student engagement through gamified learning.</p>
+                            </div>
+                            <div class="banner-avatar">
+                                <div class="avatar-illustration"></div>
+                            </div>
+                        </div>
+                        <div class="module-overview-card">
+                            <h3>Overview</h3>
+                            <p>The Quiz Module allows students to access subject-specific quizzes, track performance, and review past attempts in a seamless, user-friendly interface.</p>
+                        </div>
+                        <div class="dashboard-stat-grid">
+                            <div class="stat-card">
+                                <p class="stat-label">Active Quizzes</p>
+                                <h3>12</h3>
+                            </div>
+                            <div class="stat-card">
+                                <p class="stat-label">Total Subjects</p>
+                                <h3>6</h3>
+                            </div>
+                            <div class="stat-card">
+                                <p class="stat-label">Completion Rate</p>
+                                <h3>92%</h3>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="dashboard-tab-section" data-tab="courses">
+                        <div class="dashboard-banner">
+                            <div class="banner-copy">
+                                <p class="banner-eyebrow">Quiz Dashboard</p>
+                                <h2>Active and Upcoming Quizzes</h2>
+                                <p>Browse available quizzes, filter by subject, and start practicing in a distraction-free environment.</p>
+                            </div>
+                            <div class="banner-avatar">
+                                <div class="avatar-illustration"></div>
+                            </div>
+                        </div>
+                        <div class="quiz-overview-grid">
+                            <div class="quiz-card">
+                                <h4>Biology MCQ Quiz</h4>
+                                <p>10 questions, 15 minutes, completed 85%.</p>
+                            </div>
+                            <div class="quiz-card">
+                                <h4>Mathematics Practice</h4>
+                                <p>12 questions, 20 minutes, due tomorrow.</p>
+                            </div>
+                            <div class="quiz-card">
+                                <h4>English Grammar Test</h4>
+                                <p>8 questions, 12 minutes, scheduled soon.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="dashboard-tab-section" data-tab="tasks">
+                        <div class="dashboard-banner">
+                            <div class="banner-copy">
+                                <p class="banner-eyebrow">Task Management</p>
+                                <h2>Upcoming Assessment Tasks</h2>
+                                <p>Receive alerts for scheduled quizzes, pending review, and assignment deadlines.</p>
+                            </div>
+                            <div class="banner-avatar">
+                                <div class="avatar-illustration"></div>
+                            </div>
+                        </div>
+                        <section class="content-card upcoming-tasks">
+                            <div class="card-header"><h3>Upcoming Tasks</h3><span>3 items</span></div>
+                            <ul class="task-list">
+                                <li class="task-item"><strong>Biology Quiz</strong> starts in 2 hours</li>
+                                <li class="task-item"><strong>Maths Revision</strong> due tonight</li>
+                                <li class="task-item"><strong>English Exercise</strong> review answers</li>
+                            </ul>
+                        </section>
+                    </div>
+                    <div class="dashboard-tab-section" data-tab="progress">
+                        <div class="dashboard-banner">
+                            <div class="banner-copy">
+                                <p class="banner-eyebrow">Performance Trends</p>
+                                <h2>Progress Tracking</h2>
+                                <p>Visual progress bars and history data reflecting quiz results and skills improvement.</p>
+                            </div>
+                            <div class="banner-avatar">
+                                <div class="avatar-illustration"></div>
+                            </div>
+                        </div>
+                        <section class="content-card recent-activity">
+                            <div class="card-header"><h3>Recent Activity</h3><span>Latest updates</span></div>
+                            <ul class="activity-list">
+                                <li class="activity-item">Completed <strong>Physics Lab Quiz</strong> with 88% score</li>
+                                <li class="activity-item">Reviewed <strong>Chemistry Results</strong> and corrections</li>
+                                <li class="activity-item">Opened <strong>History Assessment</strong> summary</li>
+                            </ul>
+                        </section>
+                        <div class="quiz-overview-grid" style="margin-top: 22px;">
+                            <div class="quiz-card">
+                                <h4>Progress</h4>
+                                <p>Learning performance is up 14% this week.</p>
+                                <div class="progress-bar"><span style="width: 84%;"></span></div>
+                            </div>
+                            <div class="quiz-card">
+                                <h4>Accuracy</h4>
+                                <p>Correct answers average across quizzes.</p>
+                                <div class="progress-bar"><span style="width: 78%;"></span></div>
+                            </div>
+                        </div>
+                    </div>
+                </main>
+            </div>
+        </section>
+
         <!-- [4] EDU-LINK ASSISTANT (🔒 Sign In-க்கு பின் மட்டுமே பார்க்க முடியும்) -->
         <section id="chatbot" class="page-section">
             <div class="section-container">
@@ -251,7 +469,7 @@
 
         const languages = {
             tamil: {
-                "nav-home": "முகப்பு", "nav-resources": "வளங்கள் கூடம்", "nav-pro": "3D Lab", "nav-chatbot": "Edu-Link Assistant", "btn-signin": "உள்நுழைக",
+                "nav-home": "முகப்பு", "nav-resources": "வளங்கள் கூடம்", "nav-pro": "3D ஆய்வகம் அமைப்புகள்", "nav-chatbot": "Edu-Link Assistant", "nav-dashboard": "டாஷ்போர்டு", "btn-signin": "உள்நுழைக",
                 "modal-title": "உள்நுழைவு தளம்", "modal-desc": "உங்களது பிரத்தியேக கல்விப் பலகையை அணுக உங்கள் விபரங்களை உள்ளிடவும்.",
                 "place-name": "உங்கள் பெயர் (Name)", "place-email": "மின்னஞ்சல் முகவரி (Email Address)", "place-password": "கடவுச்சொல் (Password)",
                 "btn-submit": "உள்நுழைக", "hero-title": "இலங்கை மாணவர்களுக்கான <br>அதிநவீன <span class='gradient-text'>கல்விப் பேராற்றல்</span>",
@@ -270,11 +488,12 @@
                 "cell-vacuole-label": "நுண்குமிழி", "hud-init-title": "<i class='fas fa-circle-info'></i> Quantum Atom System", "hud-init-desc": "அணுக்கருவைச் சுற்றி எலக்ட்ரான்கள் வெவ்வேறு ஆற்றல் மட்டங்களில் முப்பரிமாணப் பாதையில் சுழலும் இயக்கம்.",
                 "lab-model-1": "அணு மாதிரி கட்டமைப்பு", "lab-model-2": "தாவரக் கல உயிரியல்", "place-chat": "உங்கள் கேள்வியையை இங்கே தட்டச்சு செய்யவும்...",
                 "toast-initial": "சிஸ்டம் மேட்ரிக்ஸ் லோட் ஆகிவிட்டது!", "toast-welcome": "அனுமதி வழங்கப்பட்டது! சுயவிவரத் தரவுத்தளம் ஒத்திசைக்கப்பட்டது.", "chat-welcome": "வணக்கம்! நான் உங்களது எடு-லின்க் AI உதவியாளன். உங்களுக்கு இன்று என்ன உதவி தேவை?",
+                "dash-title": "மாணவர் ஸ்மார்ட் டாஷ்போர்டு", "dash-desc": "உங்கள் கல்வி முன்னேற்றம், எதிர்வரும் பரீட்சைகள் மற்றும் தனிப்பயன் கற்றல் இலக்குகளை ஒரே இடத்தில் ஒருங்கிணைக்கவும்.", "dash-card1-title": "திறன் மதிப்பீடு", "dash-card1-text": "பாட விஷயங்களில் உங்கள் தற்போதைய செயல்திறன் மற்றும் வளர்ச்சி அளவுகளை காண்க.", "dash-card2-title": "எதிர்வரும் பரீட்சைகள்", "dash-card2-text": "நியமிக்கப்பட்ட பரீட்சைகள், பணிகள் மற்றும் மறுஅறிவிப்புகளை கண்காணிக்கவும்.", "dash-card3-title": "கற்றல் பாதை", "dash-card3-text": "உங்கள் வகுப்பு மற்றும் பாட தேர்வுகளுக்குப் பொருந்தும் பரிந்துரைக்கப்பட்ட கற்றல் இலக்குகளைப் பெறுங்கள்.",
                 "lab-model-1-hud-t": "<i class='fas fa-circle-info'></i> Quantum Atom System", "lab-model-1-hud-d": "அணுக்கருவைச் சுற்றி எலக்ட்ரான்கள் வெவ்வேறு ஆற்றல் மட்டங்களில் முப்பரிமாணப் பாதையில் சுழலும் இயக்கம்.",
                 "lab-model-2-hud-t": "<i class='fas fa-circle-info'></i> Plant Cell Structure", "lab-model-2-hud-d": "தாவரக் கலத்தின் மிக முக்கியமான நுண்ணுறுப்புகள் முப்பரிமாண வடிவில்."
             },
             sinhala: {
-                "nav-home": "ප්‍රධාන පිටුව", "nav-resources": "සම්පත් මධ්‍යස්ථානය", "nav-pro": "3D විද්‍යාගාරය", "nav-chatbot": "Edu-Link Assistant", "btn-signin": "ඇතුල්වන්න",
+                "nav-home": "ප්‍රධාන පිටුව", "nav-resources": "සම්පත් මධ්‍යස්ථානය", "nav-pro": "3D ලැබ් පද්ධති", "nav-chatbot": "Edu-Link Assistant", "nav-dashboard": "ඩැෂ්බෝර්ඩ්", "btn-signin": "ඇතුල්වන්න",
                 "modal-title": "ඇතුල්වීමේ ද්වාරය", "modal-desc": "ඔබගේ පුද්ගලික අධ්‍යාපන පුවරුවට ප්‍රවේශ වීමට කරුණාකර ඔබගේ තොරතුරු ඇතුලත් කරන්න.",
                 "place-name": "ඔබේ නම (Name)", "place-email": "විද්‍යුත් තැපෑල (Email Address)", "place-password": "මුරපදය (Password)",
                 "btn-submit": "පද්ධතිය ක්‍රියාත්මක කරන්න", "hero-title": "ශ්‍රී ලාංකික සිසුන් සඳහා <br>අතිනවීන <span class='gradient-text'>අධ්‍යාපනික බලවේගය</span>",
@@ -297,7 +516,7 @@
                 "lab-model-2-hud-t": "<i class='fas fa-circle-info'></i> ශාක සෛල ව්‍යුහය", "lab-model-2-hud-d": "ත්‍රිමාණ ආකාරයෙන් ශාක සෛලයක වැදගත්ම ක්ෂුද්‍ර අවයව ව්‍යුහය."
             },
             english: {
-                "nav-home": "Home", "nav-resources": "Resources Hub", "nav-pro": "3D Lab", "nav-chatbot": "Edu-Link Assistant", "btn-signin": "Sign In",
+                "nav-home": "Home", "nav-resources": "Resources Hub", "nav-pro": "3D Lab Systems", "nav-chatbot": "Edu-Link Assistant", "nav-dashboard": "Dashboard", "btn-signin": "Sign In",
                 "modal-title": "Login Portal", "modal-desc": "Please enter your credentials to unlock your academic dashboard.",
                 "place-name": "Your Name", "place-email": "Email Address", "place-password": "Password",
                 "btn-submit": "LogIn", "hero-title": "Next-Gen Academic <br><span class='gradient-text'>Ecosystem</span> for Sri Lankan Students",
@@ -510,7 +729,7 @@
             const subjectVal = document.getElementById('filter-subject').value;
             const yearVal = document.getElementById('filter-year').value;
 
-            document.querySelectorAll('#mega-papers-grid .educational-card').forEach(card => {
+            document.querySelectorAll('#mega-papers-grid .lab-card').forEach(card => {
                 const matchSection = (sectionVal === 'all' || card.getAttribute('data-section') === sectionVal);
                 const matchGrade = (gradeVal === 'all' || card.getAttribute('data-grade') === gradeVal);
                 const matchSubject = (subjectVal === 'all' || card.getAttribute('data-subject') === subjectVal);
