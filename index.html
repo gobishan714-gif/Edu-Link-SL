@@ -353,6 +353,7 @@ papers.forEach(paper => {
                         <a href="#" class="sidebar-link" data-tab="courses"><i class="fas fa-book-open"></i> Courses</a>
                         <a href="#" class="sidebar-link" data-tab="tasks"><i class="fas fa-calendar-check"></i> Tasks</a>
                         <a href="#" class="sidebar-link" data-tab="progress"><i class="fas fa-chart-simple"></i> Progress</a>
+                        <a href="#" class="sidebar-link" data-tab="learning-path"><i class="fas fa-route"></i> AI Learning Path</a>
                     </nav>
                     <div class="sidebar-footer">Student Dashboard</div>
                 </aside>
@@ -465,6 +466,170 @@ papers.forEach(paper => {
                             </div>
                         </div>
                     </div>
+
+                    <!-- AI Learning Path Tab -->
+                    <div class="dashboard-tab-section" data-tab="learning-path">
+                        <div class="dashboard-banner">
+                            <div class="banner-copy">
+                                <p class="banner-eyebrow">AI-Powered</p>
+                                <h2>Personalized Learning Path</h2>
+                                <p>Your adaptive study roadmap updates in real-time based on quiz performance and identified knowledge gaps across the Sri Lankan curriculum.</p>
+                            </div>
+                            <div class="banner-avatar">
+                                <div class="avatar-illustration"></div>
+                            </div>
+                        </div>
+
+                        <!-- Legend -->
+                        <div class="lp-legend">
+                            <span class="lp-legend-item"><span class="lp-dot lp-green"></span> Completed</span>
+                            <span class="lp-legend-item"><span class="lp-dot lp-yellow"></span> Needs Review</span>
+                            <span class="lp-legend-item"><span class="lp-dot lp-red"></span> Knowledge Gap</span>
+                            <span class="lp-legend-item"><span class="lp-dot lp-grey"></span> Not Started</span>
+                        </div>
+
+                        <!-- Visual Roadmap -->
+                        <div class="lp-roadmap">
+                            <div class="lp-subject-track">
+                                <div class="lp-track-label"><i class="fas fa-flask"></i> Chemistry</div>
+                                <div class="lp-nodes">
+                                    <div class="lp-node lp-node-green">
+                                        <div class="lp-node-circle"><i class="fas fa-check"></i></div>
+                                        <span>Atomic Structure</span>
+                                    </div>
+                                    <div class="lp-connector"></div>
+                                    <div class="lp-node lp-node-green">
+                                        <div class="lp-node-circle"><i class="fas fa-check"></i></div>
+                                        <span>Periodicity</span>
+                                    </div>
+                                    <div class="lp-connector"></div>
+                                    <div class="lp-node lp-node-red lp-node-priority">
+                                        <div class="lp-node-circle"><i class="fas fa-exclamation"></i></div>
+                                        <span>Hybridization</span>
+                                    </div>
+                                    <div class="lp-connector lp-connector-dim"></div>
+                                    <div class="lp-node lp-node-grey">
+                                        <div class="lp-node-circle"><i class="fas fa-lock"></i></div>
+                                        <span>Organic Reactions</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="lp-subject-track">
+                                <div class="lp-track-label"><i class="fas fa-square-root-alt"></i> Mathematics</div>
+                                <div class="lp-nodes">
+                                    <div class="lp-node lp-node-green">
+                                        <div class="lp-node-circle"><i class="fas fa-check"></i></div>
+                                        <span>Algebra</span>
+                                    </div>
+                                    <div class="lp-connector"></div>
+                                    <div class="lp-node lp-node-yellow">
+                                        <div class="lp-node-circle"><i class="fas fa-clock"></i></div>
+                                        <span>Calculus</span>
+                                    </div>
+                                    <div class="lp-connector"></div>
+                                    <div class="lp-node lp-node-red lp-node-priority">
+                                        <div class="lp-node-circle"><i class="fas fa-exclamation"></i></div>
+                                        <span>Statistics</span>
+                                    </div>
+                                    <div class="lp-connector lp-connector-dim"></div>
+                                    <div class="lp-node lp-node-grey">
+                                        <div class="lp-node-circle"><i class="fas fa-lock"></i></div>
+                                        <span>Vectors</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="lp-subject-track">
+                                <div class="lp-track-label"><i class="fas fa-dna"></i> Biology</div>
+                                <div class="lp-nodes">
+                                    <div class="lp-node lp-node-green">
+                                        <div class="lp-node-circle"><i class="fas fa-check"></i></div>
+                                        <span>Cell Biology</span>
+                                    </div>
+                                    <div class="lp-connector"></div>
+                                    <div class="lp-node lp-node-green">
+                                        <div class="lp-node-circle"><i class="fas fa-check"></i></div>
+                                        <span>Genetics</span>
+                                    </div>
+                                    <div class="lp-connector"></div>
+                                    <div class="lp-node lp-node-yellow">
+                                        <div class="lp-node-circle"><i class="fas fa-clock"></i></div>
+                                        <span>Ecology</span>
+                                    </div>
+                                    <div class="lp-connector lp-connector-dim"></div>
+                                    <div class="lp-node lp-node-grey">
+                                        <div class="lp-node-circle"><i class="fas fa-lock"></i></div>
+                                        <span>Evolution</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Gaps + Review Reminders -->
+                        <div class="lp-two-col">
+                            <div class="content-card">
+                                <div class="card-header">
+                                    <h3><i class="fas fa-triangle-exclamation" style="color:#ff4757"></i>&nbsp; Knowledge Gaps</h3>
+                                    <span>2 critical</span>
+                                </div>
+                                <div class="lp-gap-list">
+                                    <div class="lp-gap-item">
+                                        <div class="lp-gap-icon lp-icon-red"><i class="fas fa-flask"></i></div>
+                                        <div class="lp-gap-info">
+                                            <strong>Organic Chemistry – Hybridization</strong>
+                                            <p>Failed 4 of 5 recent quiz questions on sp² / sp³ hybridization</p>
+                                        </div>
+                                        <button class="lp-action-btn lp-btn-red" onclick="showToast('Loading remedial Hybridization module...')"><i class="fas fa-play"></i> Study Now</button>
+                                    </div>
+                                    <div class="lp-gap-item">
+                                        <div class="lp-gap-icon lp-icon-red"><i class="fas fa-chart-bar"></i></div>
+                                        <div class="lp-gap-info">
+                                            <strong>Mathematics – Probability</strong>
+                                            <p>Consistently scoring below 40% on probability questions</p>
+                                        </div>
+                                        <button class="lp-action-btn lp-btn-red" onclick="showToast('Loading simplified Statistics module...')"><i class="fas fa-play"></i> Study Now</button>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="content-card">
+                                <div class="card-header">
+                                    <h3><i class="fas fa-rotate" style="color:#ffa502"></i>&nbsp; Review Reminders</h3>
+                                    <span>Spaced Repetition</span>
+                                </div>
+                                <div class="lp-gap-list">
+                                    <div class="lp-gap-item">
+                                        <div class="lp-gap-icon lp-icon-yellow"><i class="fas fa-dna"></i></div>
+                                        <div class="lp-gap-info">
+                                            <strong>Genetics – Mendelian Laws</strong>
+                                            <p>Mastered 18 days ago — overdue for spaced review</p>
+                                        </div>
+                                        <button class="lp-action-btn lp-btn-yellow" onclick="showToast('Starting Genetics quick review...')"><i class="fas fa-redo"></i> Review</button>
+                                    </div>
+                                    <div class="lp-gap-item">
+                                        <div class="lp-gap-icon lp-icon-yellow"><i class="fas fa-calculator"></i></div>
+                                        <div class="lp-gap-info">
+                                            <strong>Algebra – Quadratics</strong>
+                                            <p>Mastered 15 days ago — 1 day until scheduled review</p>
+                                        </div>
+                                        <button class="lp-action-btn lp-btn-yellow" onclick="showToast('Starting Algebra quick review...')"><i class="fas fa-redo"></i> Review</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- AI Next Step Recommendation -->
+                        <div class="lp-next-step-card">
+                            <div class="lp-next-step-icon"><i class="fas fa-robot"></i></div>
+                            <div class="lp-next-step-content">
+                                <p class="banner-eyebrow" style="margin-bottom:6px">AI Recommendation — Your Next Priority</p>
+                                <h3>Organic Chemistry: Hybridization</h3>
+                                <p>Based on your quiz history, a simplified 15-minute module on sp² and sp³ hybridization has been queued. Complete this before advancing to Organic Reactions.</p>
+                            </div>
+                            <button class="btn btn-primary cyber-btn lp-start-btn" onclick="showToast('AI Learning Module starting — good luck!')">
+                                <i class="fas fa-brain"></i> Start Module
+                            </button>
+                        </div>
+                    </div>
+
                 </main>
             </div>
         </section>
