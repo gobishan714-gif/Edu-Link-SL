@@ -496,6 +496,118 @@ body.light-theme .chat-input-area { background: #fff; }
     from { transform: rotate(0deg); }
     to { transform: rotate(360deg); }
 }
+* ── AI Learning Path Tab ── */
+.lp-legend {
+    display: flex; flex-wrap: wrap; gap: 18px; margin: 22px 0 24px;
+    padding: 14px 20px; background: rgba(9,14,28,0.9);
+    border: 1px solid rgba(0,242,254,0.12); border-radius: 18px;
+}
+.lp-legend-item { display: flex; align-items: center; gap: 8px; font-size: 0.85rem; font-weight: 600; color: #c9d6f8; }
+.lp-dot { width: 12px; height: 12px; border-radius: 50%; flex-shrink: 0; }
+.lp-green  { background: #39ff14; box-shadow: 0 0 8px #39ff14; }
+.lp-yellow { background: #ffa502; box-shadow: 0 0 8px #ffa502; }
+.lp-red    { background: #ff4757; box-shadow: 0 0 8px #ff4757; }
+.lp-grey   { background: rgba(255,255,255,0.2); }
+
+.lp-roadmap {
+    display: flex; flex-direction: column; gap: 18px; margin-bottom: 24px;
+    background: rgba(9,14,28,0.9); border: 1px solid rgba(0,242,254,0.12);
+    border-radius: 24px; padding: 24px;
+}
+.lp-subject-track { display: flex; align-items: center; gap: 16px; flex-wrap: wrap; }
+.lp-track-label {
+    width: 148px; flex-shrink: 0; font-size: 0.88rem; font-weight: 700;
+    color: #8feaff; display: flex; align-items: center; gap: 8px;
+}
+.lp-nodes { display: flex; align-items: center; gap: 0; flex-wrap: wrap; flex: 1; }
+
+.lp-node {
+    display: flex; flex-direction: column; align-items: center; gap: 6px;
+    cursor: default; min-width: 80px;
+}
+.lp-node span { font-size: 0.75rem; font-weight: 600; color: #c9d6f8; text-align: center; max-width: 90px; }
+.lp-node-circle {
+    width: 42px; height: 42px; border-radius: 50%; display: flex; align-items: center;
+    justify-content: center; font-size: 1rem; font-weight: 800; border: 2px solid;
+    transition: transform 0.2s;
+}
+.lp-node:hover .lp-node-circle { transform: scale(1.12); }
+
+.lp-node-green  .lp-node-circle { background: rgba(57,255,20,0.15); border-color: #39ff14; color: #39ff14; }
+.lp-node-yellow .lp-node-circle { background: rgba(255,165,2,0.15); border-color: #ffa502; color: #ffa502; }
+.lp-node-red    .lp-node-circle { background: rgba(255,71,87,0.18); border-color: #ff4757; color: #ff4757; }
+.lp-node-grey   .lp-node-circle { background: rgba(255,255,255,0.04); border-color: rgba(255,255,255,0.2); color: rgba(255,255,255,0.25); }
+
+.lp-node-priority .lp-node-circle { animation: lp-pulse-red 1.6s ease-in-out infinite; }
+@keyframes lp-pulse-red {
+    0%,100% { box-shadow: 0 0 0 0 rgba(255,71,87,0); }
+    50%      { box-shadow: 0 0 0 8px rgba(255,71,87,0.25); }
+}
+
+.lp-connector {
+    flex: 1; height: 2px; background: rgba(0,242,254,0.35); min-width: 18px;
+    margin-bottom: 20px;
+}
+.lp-connector-dim { background: rgba(255,255,255,0.1); }
+
+.lp-two-col { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; margin-bottom: 24px; }
+
+.lp-gap-list { display: flex; flex-direction: column; gap: 14px; }
+.lp-gap-item {
+    display: flex; align-items: center; gap: 14px; padding: 14px;
+    background: rgba(255,255,255,0.03); border-radius: 16px;
+    border: 1px solid rgba(255,255,255,0.07);
+}
+.lp-gap-icon {
+    width: 42px; height: 42px; border-radius: 12px; display: flex;
+    align-items: center; justify-content: center; font-size: 1.1rem; flex-shrink: 0;
+}
+.lp-icon-red    { background: rgba(255,71,87,0.15);  color: #ff4757; }
+.lp-icon-yellow { background: rgba(255,165,2,0.15);  color: #ffa502; }
+.lp-gap-info { flex: 1; }
+.lp-gap-info strong { display: block; font-size: 0.9rem; color: #edf4ff; margin-bottom: 3px; }
+.lp-gap-info p { margin: 0; font-size: 0.8rem; color: #9eb7ff; line-height: 1.5; }
+
+.lp-action-btn {
+    flex-shrink: 0; padding: 8px 14px; border-radius: 10px; border: none;
+    font-size: 0.8rem; font-weight: 700; cursor: pointer; display: flex;
+    align-items: center; gap: 6px; transition: transform 0.2s, opacity 0.2s;
+    white-space: nowrap;
+}
+.lp-action-btn:hover { transform: translateY(-2px); opacity: 0.9; }
+.lp-btn-red    { background: rgba(255,71,87,0.2);  color: #ff4757;  border: 1px solid rgba(255,71,87,0.4); }
+.lp-btn-yellow { background: rgba(255,165,2,0.2);  color: #ffa502;  border: 1px solid rgba(255,165,2,0.4); }
+
+.lp-next-step-card {
+    display: flex; align-items: center; gap: 22px; padding: 26px 28px;
+    background: linear-gradient(135deg, rgba(0,242,254,0.07), rgba(124,58,237,0.09));
+    border: 1px solid rgba(0,242,254,0.2); border-radius: 24px;
+    box-shadow: 0 18px 40px rgba(0,0,0,0.25);
+}
+.lp-next-step-icon {
+    width: 56px; height: 56px; border-radius: 18px; flex-shrink: 0;
+    background: rgba(0,242,254,0.12); border: 1px solid rgba(0,242,254,0.2);
+    display: flex; align-items: center; justify-content: center;
+    font-size: 1.5rem; color: var(--neon-blue);
+}
+.lp-next-step-content { flex: 1; }
+.lp-next-step-content h3 { margin: 0 0 8px; color: #edf4ff; font-size: 1.2rem; }
+.lp-next-step-content p  { margin: 0; color: #c9d6f8; font-size: 0.9rem; line-height: 1.6; }
+.lp-start-btn { white-space: nowrap; flex-shrink: 0; }
+
+/* Mobile adjustments for Learning Path */
+@media (max-width: 968px) {
+    .lp-two-col { grid-template-columns: 1fr; }
+    .lp-subject-track { flex-direction: column; align-items: flex-start; gap: 8px; }
+    .lp-track-label { width: auto; }
+    .lp-connector { min-width: 12px; }
+    .lp-next-step-card { flex-direction: column; text-align: center; }
+    .lp-next-step-icon { align-self: center; }
+    .lp-start-btn { width: 100%; justify-content: center; }
+    .lp-gap-item { flex-wrap: wrap; }
+    .lp-action-btn { margin-left: auto; }
+}
+
 /* ── மொபைல் சாதனங்களுக்கான முழுமையான வடிவமைப்பு ── */
 @media (max-width: 968px) {
     /* 1. வழிசெலுத்தல் பட்டி (Navbar) */
@@ -510,6 +622,197 @@ body.light-theme .chat-input-area { background: #fff; }
         overflow-x: auto; 
         justify-content: flex-start; 
         padding-bottom: 5px; 
+
+    /* 1. Navbar */
+    .navbar {
+        flex-direction: column;
+        gap: 10px;
+        padding: 12px 15px;
+        height: auto;
+    }
+    .nav-links {
+        width: 100%;
+        overflow-x: auto;
+        justify-content: flex-start;
+        padding-bottom: 5px;
+        gap: 8px;
+        -webkit-overflow-scrolling: touch;
+    }
+    .nav-btn {
+        padding: 8px 12px;
+        font-size: 0.78rem;
+        white-space: nowrap;
+    }
+    .nav-right-actions {
+        width: 100%;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 8px;
+    }
+
+    /* 2. Hero Section */
+    .hero-3d-wrapper {
+        grid-template-columns: 1fr;
+        text-align: center;
+        padding: 20px 10px;
+        min-height: auto;
+        gap: 20px;
+    }
+    .card-viewport-3d {
+        display: none;
+    }
+    .glitch-title {
+        font-size: 1.9rem;
+    }
+    .hero-subtext {
+        font-size: 0.95rem;
+        max-width: 100%;
+    }
+    .hero-buttons {
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+    .hologram-tag {
+        font-size: 0.75rem;
+    }
+
+    /* 3. Resources Section */
+    .filter-control-panel {
+        grid-template-columns: 1fr 1fr;
+    }
+    .resources-grid {
+        grid-template-columns: 1fr;
+    }
+
+    /* 4. 3D Lab Section */
+    .metaverse-container {
+        flex-direction: column;
+        height: auto;
+        min-height: auto;
+        padding: 12px;
+        gap: 15px;
+    }
+    .main-viewer {
+        min-height: 320px;
+        width: 100%;
+    }
+    .viewer-pictures {
+        grid-template-columns: 1fr;
+        gap: 12px;
+    }
+    .sidebar-list {
+        max-height: 220px;
+        overflow-y: auto;
+    }
+
+    /* 5. Student Dashboard */
+    .student-dashboard-layout {
+        grid-template-columns: 1fr;
+        padding: 16px;
+        gap: 16px;
+    }
+    .dashboard-sidebar {
+        padding: 16px;
+    }
+    .sidebar-nav {
+        flex-direction: row;
+        flex-wrap: wrap;
+        gap: 8px;
+    }
+    .sidebar-link {
+        padding: 10px 12px;
+        font-size: 0.85rem;
+        border-radius: 12px;
+        flex: 1 1 auto;
+        justify-content: center;
+    }
+    .sidebar-footer {
+        display: none;
+    }
+    .dashboard-banner {
+        flex-direction: column;
+        padding: 18px;
+        gap: 16px;
+    }
+    .banner-copy {
+        max-width: 100%;
+    }
+    .banner-avatar {
+        display: none;
+    }
+    .dashboard-banner h2 {
+        font-size: 1.5rem;
+    }
+    .dashboard-stat-grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 12px;
+    }
+    .quiz-overview-grid {
+        grid-template-columns: 1fr;
+        gap: 12px;
+    }
+    .module-overview-card {
+        padding: 18px;
+    }
+
+    /* 6. Chatbot Section */
+    .chat-container {
+        height: auto;
+        min-height: 450px;
+        grid-template-rows: 1fr 70px;
+    }
+    .chat-box {
+        min-height: 300px;
+    }
+
+    /* 7. General */
+    .section-title {
+        font-size: 1.4rem;
+    }
+    .main-3d-scene {
+        padding: 20px 3%;
+    }
+    .modal-box {
+        padding: 30px 20px;
+        margin: 0 15px;
+        max-width: calc(100% - 30px);
+    }
+}
+
+/* ── சிறிய மொபைல் சாதனங்கள் (≤480px) ── */
+@media (max-width: 480px) {
+    .navbar {
+        padding: 10px;
+    }
+    .nav-btn {
+        padding: 7px 10px;
+        font-size: 0.74rem;
+    }
+    .nav-right-actions {
+        gap: 6px;
+    }
+    .menu-signin-btn {
+        padding: 8px 14px;
+        font-size: 0.85rem;
+    }
+    .glitch-title {
+        font-size: 1.55rem;
+    }
+    .hero-buttons .btn {
+        padding: 10px 18px;
+        font-size: 0.88rem;
+    }
+    .filter-control-panel {
+        grid-template-columns: 1fr;
+    }
+    .dashboard-stat-grid {
+        grid-template-columns: 1fr;
+    }
+    .dashboard-banner h2 {
+        font-size: 1.25rem;
+    }
+    .lab-card {
+        padding: 10px;
         gap: 10px;
     }
     
@@ -518,17 +821,41 @@ body.light-theme .chat-input-area { background: #fff; }
         grid-template-columns: 1fr; 
         text-align: center; 
         padding: 20px 10px; 
+    .lab-card .card-info h4 {
+        font-size: 0.9rem;
+    }
+    .main-3d-scene {
+        padding: 15px 3%;
+    }
+    .modal-box {
+        padding: 22px 16px;
+    }
+    .sidebar-link {
+        padding: 8px 10px;
+        font-size: 0.8rem;
+    }
+    .section-title {
+        font-size: 1.25rem;
     }
     .card-viewport-3d { 
         display: none; /* மொபைலில் 3D கார்டை மறைத்தல் */
+    .toast {
+        padding: 12px 18px;
+        font-size: 0.85rem;
+        border-radius: 30px;
+        max-width: 90vw;
     }
     
     /* 3. பொதுவான மாற்றங்கள் */
     .filter-control-panel { 
         grid-template-columns: 1fr; 
+    .stat-card {
+        padding: 18px;
     }
     .sidebar-list { 
         max-height: 300px; 
         overflow-y: auto; 
+    .stat-card h3 {
+        font-size: 1.8rem;
     }
-}
+} 
