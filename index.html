@@ -372,6 +372,36 @@ papers.forEach(paper => {
                             <h3>Overview</h3>
                             <p>The Quiz Module allows students to access subject-specific quizzes, track performance, and review past attempts in a seamless, user-friendly interface.</p>
                         </div>
+                        <!-- AI Assistant HTML -->
+<div id="ai-assistant-container" style="margin-top: 20px; padding: 20px; background: #1e293b; border-radius: 16px; border: 1px solid #334155; color: white;">
+    <h2 style="margin-bottom: 15px;">Edu-Link Assistant</h2>
+    <input type="text" id="ai-input" placeholder="Ask about admissions..." style="width: 100%; padding: 10px; border-radius: 8px; border: none; background: #0f172a; color: white; margin-bottom: 10px;">
+    <button onclick="askAI()" style="background: #2563eb; padding: 10px 20px; border-radius: 8px; border: none; color: white; cursor: pointer;">Ask AI</button>
+    <div id="ai-response" style="margin-top: 15px; color: #94a3b8;"></div>
+</div>
+
+<!-- JavaScript Logic -->
+<script>
+    async function askAI() {
+        const input = document.getElementById('ai-input').value;
+        const responseDiv = document.getElementById('ai-response');
+        
+        responseDiv.innerText = "Searching...";
+
+        try {
+            // இங்கே உங்கள் API endpoint-ஐ மாற்றவும்
+            const res = await fetch('YOUR_BACKEND_API_URL/api/chat', {
+                method: 'POST',
+                headers: { 'Content-Type': 'application/json' },
+                body: JSON.stringify({ prompt: input + " in Sri Lankan university context." })
+            });
+            const data = await res.json();
+            responseDiv.innerText = data.reply;
+        } catch (error) {
+            responseDiv.innerText = "Error connecting to AI.";
+        }
+    }
+</script>
                         <div class="dashboard-stat-grid">
                             <div class="stat-card">
                                 <p class="stat-label">Active Quizzes</p>
